@@ -1,3 +1,9 @@
+sync-ldap-subtrees (0.4.5-1) unstable; urgency=medium
+
+  * Miscellaneous tasks - dependencies - Update dependencies
+
+ -- Matthias Hörmann <mhoermann@gmail.com>  Fri, 04 Dec 2026 16:12:17 +0100
+
 sync-ldap-subtrees (0.4.4-1) unstable; urgency=medium
 
   * Bug fixes No spurious delete failures below a deleted entry
